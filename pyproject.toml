@@ -1,0 +1,19 @@
+[project]
+name = "valida_cpf"
+version = "0.0.1"
+authors = [
+  { name="Jefferson Guedes", email="jeffersonguedes0211@gmail.com" },
+]
+description = "O projeto é um simples conversor de CPF validando caracteres especiais, digitos verificadores e permitindo formatar usando caracter ou não"
+readme = "README.md"
+requires-python = ">=3.10"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+license = "MIT"
+license-files = ["LICEN[CS]E*"]
+
+[project.urls]
+Homepage = "https://github.com/JeffersonGuedes/validar_cpf.git"
+Issues = "https://github.com/JeffersonGuedes/validar_cpf/issues"

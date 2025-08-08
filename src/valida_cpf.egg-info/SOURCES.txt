@@ -1,0 +1,12 @@
+LICENSE
+README.md
+pyproject.toml
+src/cli.py
+src/cpf/__init__.py
+src/cpf/cpf_error.py
+src/cpf/validator.py
+src/valida_cpf.egg-info/PKG-INFO
+src/valida_cpf.egg-info/SOURCES.txt
+src/valida_cpf.egg-info/dependency_links.txt
+src/valida_cpf.egg-info/top_level.txt
+tests/test_validator.py
